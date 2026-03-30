@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1703208647 source:c:\users\error\documents\programacion\c++\silver autoclicker\main.cpp
+	<windows.h>
+	<thread>
+	<mutex>
+	<cstdlib>
+	<stdlib.h>
+	<commctrl.h>
+	<unordered_map>
+
+1695645140 c:\users\error\documents\programacion\c++\silver autoclicker\stdafx.h
+	<windows.h>
+	<winbase.h>
+	<iostream>
+	<tchar.h>
+	<vector>
+	<map>
+	<algorithm>
+	<string>
+	<fstream>
+	<strsafe.h>
+
+1711239031 source:c:\users\user\documents\programacion\c++\silver autoclicker\main.cpp
+	<windows.h>
+	<thread>
+	<mutex>
+	<cstdlib>
+	<stdlib.h>
+	<commctrl.h>
+	<unordered_map>
+
